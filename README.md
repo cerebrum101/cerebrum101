@@ -1,16 +1,29 @@
-# Atay Kim
+<div align="center">
 
-Math undergrad at Nazarbayev University. I build tools for students and small research projects in scientific machine learning.
+<img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/hero.svg" width="100%" alt="cerebrum101: hyperspace banner" />
 
-[atay.top](https://atay.top) | [Telegram @ataywork](https://t.me/ataywork) | [LinkedIn](https://linkedin.com/in/ataykim)
+<p><a href="https://atay.top">atay.top</a> &nbsp;|&nbsp; <a href="https://cerebrum101.github.io/GFA/">Guide for Applicants</a> &nbsp;|&nbsp; <a href="https://t.me/ataywork">Telegram @ataywork</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/ataykim">LinkedIn</a></p>
 
-## Projects
+<img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/saber-blue.svg" width="100%" alt="Blue saber divider" />
 
-**[CoursePlanner](https://github.com/cerebrum101/courseplanner)** (TypeScript, React, React Flow, Vite)
-A degree-planning app for Nazarbayev University students. It models course prerequisites as a graph and checks semester sequences. This repo is the public demo, covering math courses in view-only mode.
+<img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/crawl.svg" width="100%" alt="Opening crawl: about me" />
 
-**[ModalStripe](https://github.com/cerebrum101/modal-stripe)** (Python)
-A study of small character-level language models with modal memory plus local attention. At about 121k parameters, final-book character perplexity is 5.592 for ModalStripe against 6.047 for full attention, across three seeds on an Apple M1 CPU. The paper and audited results are in the repo.
+<a href="https://github.com/cerebrum101?tab=repositories"><img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/city.svg" width="100%" alt="Contribution city: one tower rises for every day I contributed this year" /></a>
 
-**[KZ RAG Eval](https://github.com/cerebrum101/kz-rag-eval)** (Python)
-Compares Qwen 2.5 3B with and without BM25 retrieval on 21 Kazakh, Russian and English questions grounded in eGov Kazakhstan pages. Retrieval raised accepted-answer coverage from 33.3% to 81.0%.
+<img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/stats.svg" width="100%" alt="Contribution stats" />
+
+<img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/languages.svg" width="49%" alt="Languages across my public repositories" />
+<img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/activity.svg" width="49%" alt="My latest public GitHub activity" />
+
+<img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/saber-red.svg" width="100%" alt="Red saber divider" />
+
+<img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/skills.svg" width="100%" alt="My stack" />
+
+<!-- PINNED:START -->
+<!-- PINNED:END -->
+
+<img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/saber-green.svg" width="100%" alt="Green saber divider" />
+
+<img src="https://raw.githubusercontent.com/cerebrum101/cerebrum101/output/footer.svg" width="100%" alt="Footer" />
+
+</div>
