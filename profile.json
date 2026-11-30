@@ -1,0 +1,133 @@
+{
+ "_help": "Blank fields are filled from your GitHub profile. See README for every option.",
+ "user": "cerebrum101",
+ "name": "Atay Kim",
+ "role": "Math undergrad, scientific ML and tools for students",
+ "tagline": "Nazarbayev University, Astana",
+ "fallback_repos": [
+  "fno",
+  "courseplanner",
+  "modal-stripe",
+  "kz-rag-eval",
+  "GFA",
+  "ktz-live",
+  "baspana-radar"
+ ],
+ "skills": {
+  "Languages": [
+   [
+    "Python",
+    "python"
+   ],
+   [
+    "TypeScript",
+    "typescript"
+   ],
+   [
+    "JavaScript",
+    "javascript"
+   ],
+   [
+    "C++",
+    "cplusplus"
+   ]
+  ],
+  "Frontend": [
+   [
+    "React",
+    "react"
+   ],
+   [
+    "Next.js",
+    "nextdotjs"
+   ],
+   [
+    "HTML",
+    "html5"
+   ],
+   [
+    "CSS",
+    "css3"
+   ]
+  ],
+  "Backend & data": [
+   [
+    "Node.js",
+    "nodedotjs"
+   ],
+   [
+    "Postgres",
+    "postgresql"
+   ]
+  ],
+  "Tools": [
+   [
+    "Git",
+    "git"
+   ],
+   [
+    "Docker",
+    "docker"
+   ],
+   [
+    "Vite",
+    "vite"
+   ]
+  ]
+ },
+ "crawl": [
+  [
+   "EPISODE I",
+   "episode"
+  ],
+  [
+   "THE OPERATOR",
+   "title"
+  ],
+  [
+   "",
+   "gap"
+  ],
+  [
+   "A math student from Astana",
+   "body"
+  ],
+  [
+   "builds tools for applicants",
+   "body"
+  ],
+  [
+   "and small research projects",
+   "body"
+  ],
+  [
+   "in scientific machine",
+   "body"
+  ],
+  [
+   "learning.",
+   "body"
+  ],
+  [
+   "",
+   "gap"
+  ],
+  [
+   "Fourier operators, language",
+   "body"
+  ],
+  [
+   "models and a lot of maps....",
+   "body"
+  ]
+ ],
+ "descriptions": {
+  "fno": "Fourier neural operator (1.19M params) on 300 PhiFlow fluid sims, with a browser demo. Not a validated simulator.",
+  "courseplanner": "Degree planner for NU students: prerequisites as a graph, semester checks.",
+  "modal-stripe": "Small character-level language models with modal memory plus local attention. PPL 5.592 vs 6.047.",
+  "kz-rag-eval": "Qwen 2.5 3B with and without BM25 on 21 KZ/RU/EN eGov questions: coverage 33.3% to 81.0%.",
+  "GFA": "Guide for Applicants: a non-profit knowledge site that helps students apply to universities worldwide.",
+  "ktz-live": "Prototype map of Kazakhstan railway trains from timetable data. Partial coverage, positions inferred.",
+  "baspana-radar": "Next.js + Supabase site showing whether Astana apartment listings are priced fairly to the market."
+ }
+}
